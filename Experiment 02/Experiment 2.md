@@ -98,12 +98,6 @@ The experiment demonstrates host discovery, controlled open/closed TCP states an
 
 Host discovery, port scanning and service detection answer different questions about a system's network exposure. The controlled listener examples explain how TCP port states change with service availability and why UDP results can remain ambiguous. Scan findings should be interpreted alongside response reasons, firewall behaviour and the actual service configuration.
 
-## Viva questions
-
-- Why can a silent UDP service appear `open|filtered`?
-- How does `-sV` add information beyond `-p`?
-- Why should the TCP listener and scanner use separate terminals?
-
 ## Sources
 
 `Port Scanning and Information Gathering.pdf`, PDF pages 3–23. Existing practical evidence is in [Experiment2.pdf](Experiment2.pdf).

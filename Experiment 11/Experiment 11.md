@@ -154,13 +154,6 @@ The experiment explains foreground terminal input and connects it to the risks o
 
 The C examples demonstrate how a foreground program reads terminal input, reports character codes and writes sample text to an RTF file. They also highlight the importance of input bounds, error handling and restoration of terminal settings. Understanding these mechanisms helps distinguish ordinary application input from broader keylogging risks and informs the use of access controls and host monitoring.
 
-## Viva questions
-
-- What changes when `ICANON` and `ECHO` are cleared?
-- Why must the keystroke array have a bounds check?
-- Why is the generated `.doc` actually RTF?
-- Why is an input-device reader not automatically malicious?
-
 ## Sources
 
 `Keylogging_Lab_Experiment.pdf`, PDF pages 2–31. Code appears on PDF pages 12, 15 and 21, corresponding to printed slide labels 13/33, 16/33 and 22/33. Existing practical evidence is in [Experiment 11.pdf](<Experiment 11.pdf>).

@@ -63,12 +63,6 @@ More specific queries should reduce unrelated results, although an operator can 
 
 Advanced search operators provide a systematic way to organise publicly indexed information and identify an organisation's visible online presence. The exercise connects focused searches with the documentation of possible information exposure. Findings must be verified in context because an indexed page or document alone does not establish a security weakness.
 
-## Viva questions
-
-- How does querying a search engine differ from scanning a host?
-- What is the difference between `intitle:` and `intext:`?
-- Why does a public search result require verification before it is reported as a security issue?
-
 ## Sources
 
 `COM311_Exp1_InformationGathering.pdf`, PDF pages 2–9. Page references use the PDF page position. Existing practical evidence is available in [Experiment1.pdf](Experiment1.pdf).

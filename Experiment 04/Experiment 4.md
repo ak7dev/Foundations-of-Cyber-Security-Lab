@@ -188,12 +188,6 @@ The exercise demonstrates why bounds must be enforced at every write. Record act
 
 The C examples illustrate that writing beyond an array's capacity causes undefined behaviour and can affect neighbouring data. Bounded input and copying, space for the string terminator, and checks for failure or truncation are essential to reliable buffer handling. Compiler warnings and runtime protections support these practices but do not replace correct bounds checking.
 
-## Viva questions
-
-- Why does a ten-byte C array normally hold only nine string characters?
-- Why does successful compilation not prove that a copy is safe?
-- How does `fgets` differ from a width-limited `%s` conversion?
-
 ## Sources
 
 `Buffer_overflow.pdf`, PDF pages 3–17. Existing practical evidence is in [Experiment4.pdf](Experiment4.pdf).

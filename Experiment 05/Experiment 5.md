@@ -79,9 +79,3 @@ The two demonstrations illustrate the difference between a candidate list and a 
 ## Conclusion
 
 Dictionary guessing tests a selected list of candidates, while brute-force guessing enumerates a defined set of possibilities. The supplied local SSH demonstrations show why weak test credentials are vulnerable to these approaches and why service limits affect online attempts. Long unique passwords, authentication controls and monitoring reduce the opportunity for successful guessing.
-
-## Viva questions
-
-- Why does a dictionary attack fail when the password is absent from the list?
-- How many four-digit decimal strings include leading zeros?
-- Why do online and offline guessing have different performance limits?

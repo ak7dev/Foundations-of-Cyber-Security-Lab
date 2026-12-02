@@ -93,13 +93,6 @@ Record the version, interface, rule, validation result, test traffic and matchin
 
 A local Snort rule provides a clear link between a defined traffic pattern and the alert it generates. The ICMP example highlights the need to validate the configuration, capture the correct interface and examine matching alert evidence. An alert requires contextual interpretation, and preventing traffic requires an appropriate blocking deployment.
 
-## Viva questions
-
-- Why can an ordinary ping produce an IDS alert?
-- What do `sid` and `rev` identify?
-- Why should the configuration test include the local rule file?
-- What additional deployment capability is needed to prevent traffic?
-
 ## Sources
 
 `Snort_IDS_Experiment.pdf`, PDF pages 2–21. Existing practical evidence is in [Experiment8.pdf](Experiment8.pdf). The new handout's Snort 3 procedure is used for this Markdown file.

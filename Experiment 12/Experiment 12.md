@@ -93,13 +93,6 @@ The exercise demonstrates routed policy enforcement and adds separately verifiab
 
 The pfSense topology illustrates how a firewall placed in the client's network path can enforce ordered, stateful traffic policies. Suricata and pfBlockerNG provide additional inspection and filtering capabilities whose effectiveness depends on their configuration and deployment. Before-and-after measurements, routing checks and matching logs are needed to establish which configured control caused an observed result.
 
-## Viva questions
-
-- Why does the client need pfSense as its route out of the LAN?
-- Why must the ICMP block precede the broad LAN pass rule?
-- How can an existing state affect a repeated test?
-- How does DNSBL differ from full URL or TLS-content inspection?
-
 ## Sources
 
 `NextGen_Firewall_pfSense_Experiment.pdf`, PDF pages 2–28. The source contains GUI steps and diagnostic commands, rather than a standalone programming-language implementation.

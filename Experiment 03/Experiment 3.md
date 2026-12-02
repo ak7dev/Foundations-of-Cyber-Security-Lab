@@ -81,12 +81,6 @@ For representative packets, record protocol, source, destination, ports where ap
 
 Packet analysis connects application activity with transport, network and link-layer behaviour. Comparing HTTP and HTTPS illustrates how encryption protects application content while some communication metadata remains observable. Reliable conclusions depend on selecting the correct interface, applying suitable filters and interpreting the captured packets in context.
 
-## Viva questions
-
-- How do capture filters and display filters differ?
-- What do a DNS transaction ID and a TCP sequence number identify?
-- Why are some packet fields visible during HTTPS communication?
-
 ## Sources
 
 `Wireshark_Packet_Analysis.pdf`, PDF pages 2–26. Existing practical evidence is in [Experiment3.pdf](Experiment3.pdf).

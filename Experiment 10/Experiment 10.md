@@ -92,12 +92,6 @@ Training, a clear reporting channel, careful sender/link checking and MFA reduce
 
 An authorised Gophish simulation provides a structured way to study phishing cues and assess awareness through campaign events. Open and click counts require careful interpretation because automated scanners, proxies and image settings can affect them. The exercise supports clear reporting habits, user education and technical email protections while keeping the training audience and collected data within the agreed scope.
 
-## Viva questions
-
-- What does each of the five Gophish components contribute?
-- Why can an email-open event be misleading?
-- Why must a campaign URL be reachable from the recipients' machines?
-
 ## Sources
 
 `Phishing_Gophish_Experiment.pdf`, PDF pages 2–26. Existing practical evidence is in [Experiment 10.pdf](<Experiment 10.pdf>).

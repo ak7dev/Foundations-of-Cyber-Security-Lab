@@ -82,12 +82,6 @@ Record which traffic was actually captured, whether a cookie header was readable
 
 Cookie security depends on several complementary controls: encrypted transport, appropriate cookie attributes and effective server-side session management. Inspecting traffic and browser storage helps explain the distinct roles of Secure, HttpOnly and SameSite. These controls reduce specific risks and work alongside application protections such as session invalidation, output encoding and CSRF defences.
 
-## Viva questions
-
-- Why can Cookie-Editor display a token that Wireshark cannot read in TLS traffic?
-- Why does an HttpOnly cookie disappear from `document.cookie`?
-- How do cookie expiry and server-side session validity differ?
-
 ## Sources
 
 `Cookie_Security_Experiment.pdf`, PDF pages 2–26. Existing practical evidence is in [Experiment 9.pdf](<Experiment 9.pdf>).
